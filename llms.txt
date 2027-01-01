@@ -1,0 +1,11 @@
+# How many quantum states survive three identified emissions?
+
+What does a detector buy when the emitting sites are known? With identified emitting sites and no intermediate recovery, the largest half-filled quantum code correcting two or three emissions has dimension Θ(binom(N,N/2)/N) along Hadamard orders, including powers of two.
+
+- For the motivation and principal finding, start at README.md.
+- Use science/result.md for the detector model and logical dimension.
+- Use science/packing.md for the rank converse and a packing of disjoint codes.
+- Read references/README.md for the boundary with prior work and learning/README.md for the source bridge and dependencies.
+- Reproduce the finite cases with python3 verification/check.py. See verification/README.md for scope.
+
+Count logical levels before taking the base-two logarithm. The lower bound needs a real Hadamard matrix, and every emission must be identified before the final recovery.
